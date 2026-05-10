@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Mother's Day!</title>
+    <style>
+        /* General page styling */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fff0f5; /* Soft pink background */
+            color: #333;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* The main letter card with Fade-In Animation */
+        .container {
+            background-color: white;
+            max-width: 600px;
+            margin: 40px 20px;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            text-align: center;
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        /* Profile picture styling with Floating Animation */
+        img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid #ffb6c1; 
+            margin-bottom: 20px;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        /* Headings and text */
+        h1 {
+            font-family: 'Georgia', serif;
+            color: #d1496a; 
+            margin-top: 0;
+            margin-bottom: 25px;
+        }
+
+        p {
+            line-height: 1.7;
+            font-size: 1.1em;
+            text-align: left;
+            margin-bottom: 20px;
+        }
+
+        /* Sign-off styling */
+        .signature {
+            font-style: italic;
+            font-weight: bold;
+            text-align: right;
+            color: #d1496a;
+            margin-top: 30px;
+        }
+
+        /* Small footer at the bottom */
+        .footer {
+            margin-top: 40px;
+            font-size: 0.9em;
+            color: #999;
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+        }
+
+        /* Beating heart styling */
+        .heart {
+            display: inline-block;
+            color: #d1496a;
+            animation: heartbeat 1.5s infinite;
+        }
+
+        /* --- ANIMATIONS --- */
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-12px); }
+            100% { transform: translateY(0px); }
+        }
+
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            25% { transform: scale(1.2); }
+            50% { transform: scale(1); }
+            75% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="/1778358462417.jpg" alt="Our Beautiful Mom">
+
+        <h1>Happy Mother's Day, Mummy!</h1>
+
+        <p>Dear Mummy,</p>
+
+        <p>We wanted to do something a little different this year to show you just how much you mean to us. Thank you for always being our biggest supporter, our guiding light, and the absolute heart of our family.</p>
+
+        <p>Your endless patience, your warm hugs, and the sacrifices you've made for us never go unnoticed. We are so incredibly lucky to have you as our mother.</p>
+
+        <p>We hope today brings you as much joy as you bring to everyone around you every single day. We love you more than words can say.</p>
+
+        <p class="signature">Love always,<br>Justinah, Halleluyah, and Bolu</p>
+
+        <div class="footer">
+            Created with love for Mother's Day <span class="heart">❤️</span>
+        </div>
+    </div>
+
+</body>
+</html>
