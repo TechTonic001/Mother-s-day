@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Happy Mother's Day!</title>
     <style>
-        /* General page styling */
+
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #fff0f5; /* Soft pink background */
@@ -111,6 +111,8 @@
 </head>
 <body>
 
+    <audio id="motherDayAudio" src="hitslab-motherx27s-day-music-459424.mp3" preload="auto" loop></audio>
+
     <div class="container">
         <img src="/1778358462417.jpg" alt="Our Beautiful Mom">
 
@@ -130,6 +132,52 @@
             Created with love for Mother's Day <span class="heart">❤️</span>
         </div>
     </div>
+
+    <script>
+        const audio = document.getElementById('motherDayAudio');
+        let hasStarted = false;
+
+        const startAudio = () => {
+            if (hasStarted) {
+                return;
+            }
+
+            hasStarted = true;
+            audio.play().catch(() => {
+                hasStarted = false;
+            });
+        };
+
+        const stopAudio = () => {
+            audio.pause();
+            audio.currentTime = 0;
+            hasStarted = false;
+        };
+
+        const triggerStart = () => {
+            startAudio();
+            window.removeEventListener('click', triggerStart);
+            window.removeEventListener('keydown', triggerStart);
+            window.removeEventListener('touchstart', triggerStart);
+        };
+
+        window.addEventListener('click', triggerStart, { once: true });
+        window.addEventListener('keydown', triggerStart, { once: true });
+        window.addEventListener('touchstart', triggerStart, { once: true });
+
+        document.addEventListener('visibilitychange', () => {
+            if (document.hidden) {
+                stopAudio();
+            } else {
+                startAudio();
+            }
+        });
+
+        window.addEventListener('pageshow', startAudio);
+        window.addEventListener('focus', startAudio);
+        window.addEventListener('pagehide', stopAudio);
+        window.addEventListener('beforeunload', stopAudio);
+    </script>
 
 </body>
 </html>
